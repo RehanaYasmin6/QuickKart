@@ -1,52 +1,52 @@
+# QuickKart – Work Log
 
-# Quick Commerce Delivery App
+## Project: Quick Commerce Application
 
-## Project Details
-- Frontend: React.js
-- Backend: AWS Lambda
-- Database: DynamoDB
-- Storage: AWS S3
+### Work Completed
 
-## Time Tracking
-- Start Time: 10 : 53
-- End Time:
-- Total Time Taken:
+**1. Frontend Development**
+- Created the React application using Vite.
+- Developed Login, Dashboard and Add/Edit pages.
+- Implemented Customer, Store, Rider and Admin role-based views.
+- Added order creation, viewing, updating and deletion.
+- Implemented search, filtering and pagination.
+- Added ID proof file type and size validation.
 
-## Hour 1 — Project Setup
-- [x] Node.js and npm setup
-- [x] React project created using Vite
-- [x] GitHub setup
-- [ ] Database design
-- [ ] UI planning
+**2. Backend Development**
+- Created the AWS Lambda backend using Node.js.
+- Connected the backend through Amazon API Gateway.
+- Implemented login and order-related API operations.
+- Connected the application to DynamoDB.
 
-## Hour 2 — Backend
-- [ ] AWS Lambda APIs
-- [ ] DynamoDB integration
-- [ ] Login and authentication
-- [ ] Role-based access
+**3. Database Setup**
+- Created `QuickKartUsers`.
+- Created `QuickKartProducts`.
+- Created `QuickKartOrders`.
+- Added the required user accounts and product records.
 
-## Hour 3 — Frontend
-- [ ] Login page
-- [ ] Dashboard
-- [ ] Add/Edit page
-- [ ] API integration
+**4. AWS Storage**
+- Created a private S3 bucket for ID proof uploads.
+- Configured a separate S3 bucket for frontend hosting.
+- Enabled static website hosting and uploaded the production build.
 
-## Hour 4 — Business Logic
-- [ ] Prevent duplicate rider assignment
-- [ ] Prevent negative stock
-- [ ] Admin access restriction
-- [ ] Order status validation
-- [ ] S3 file upload
-- [ ] Search and pagination
+**5. Deployment**
+- Built the React application using `npm run build`.
+- Successfully deployed the frontend to Amazon S3.
+- Connected the frontend with the API Gateway backend.
+- Verified that the hosted login page opens.
 
-## Hour 5 — Finalization
-- [ ] Testing
-- [ ] Deployment
-- [ ] README.md
-- [ ] MISTAKES.md
-- [ ] 2-minute demo video
-- [ ] Final submission
+**6. Version Control**
+- Initialized Git in the project directory.
+- Created `.gitignore`, `README.md` and `MISTAKES.md`.
+- Created a GitHub repository.
+- Uploaded the project to the `main` branch.
 
-## GitHub
-- Repository:
-- Total Commits:
+### Project Status
+
+Frontend development, AWS backend setup, database configuration, hosting and GitHub upload have been completed.
+
+**Live Website:**  
+http://quickkart-frontend-738470137414.s3-website.eu-north-1.amazonaws.com
+
+**GitHub Repository:**  
+https://github.com/RehanaYasmin6/QuickKart
